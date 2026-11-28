@@ -14,14 +14,24 @@ City profiles: [Hong Kong](skills/specialty-coffee-atlas/references/cities/hong-
 
 ## Install
 
-Claude Code (personal skills):
+With the [skills CLI](https://skills.sh/) (Claude Code, Codex, Cursor, Cline, Amp and other agents):
+
+```bash
+npx skills add gilzero/specialty-coffee-atlas-skills
+```
+
+Add `-g` to install for your user instead of the current project, and `-y` to skip prompts. To pick the skill explicitly:
+
+```bash
+npx skills add gilzero/specialty-coffee-atlas-skills@specialty-coffee-atlas
+```
+
+Manual install (Claude Code):
 
 ```bash
 git clone https://github.com/gilzero/specialty-coffee-atlas-skills.git
 cp -R specialty-coffee-atlas-skills/skills/specialty-coffee-atlas ~/.claude/skills/
 ```
-
-Or per project: copy the folder into `<project>/.claude/skills/`.
 
 ## Layout
 
