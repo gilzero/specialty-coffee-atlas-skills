@@ -1,3 +1,5 @@
+> **Archived 2026-12-04.** Development continues in a private monorepo. This repository stays available at its last published version, so `npx skills add gilzero/specialty-coffee-atlas-skills` still installs it.
+
 # specialty-coffee-atlas-skills
 
 Agent skills for curating city specialty-coffee atlases — keeping café listings independent, open, accurate and illustrated with real, properly credited photos.
